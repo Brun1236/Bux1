@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.php
+Disallow: /profile.php
+Disallow: /advertiser.php
+Disallow: /uploads/
